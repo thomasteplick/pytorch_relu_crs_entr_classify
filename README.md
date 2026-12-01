@@ -26,7 +26,8 @@ increase the %correct up to a certain value and then it levels off with no furth
 This program uses PyTorch (without a GPU or CUDA), Python 3.13, Matplotlib, and Numpy.
 </p>
 <img width="307" height="281" alt="LinearReLUCrossEntropy1" src="https://github.com/user-attachments/assets/c2277e44-96f5-479d-8b50-c1c144c5865f" />
-<img width="458" height="310" alt="forwardPropagationEquations" src="https://github.com/user-attachments/assets/e8af259a-291d-403c-b444-3d2bc26a4881" />
+<br />
+<img width="458" height="128" alt="image" src="https://github.com/user-attachments/assets/16166398-d061-4aa9-829b-d08ee3158c74" />
 <pre>
 C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py -h
 usage: linear_relu_crossentry [-h] {100,200,500,1000,2000,5000,10000} {1,2,10,16,32,64} {0.001,0.002,0.01,0.02} {0.5,0.6,0.7,0.8,0.9} {1,2,3} {10,15,20}
