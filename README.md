@@ -23,7 +23,7 @@ size is greater than one.  This means that the weight and bias corrections are d
 increase the %correct up to a certain value and then it levels off with no further increase.
 </p>
 <p>
-This program uses PyTorch (without a GPU), Python 3.13, Matplotlib, and Numpy.
+This program uses PyTorch (without a GPU or CUDA), Python 3.13, Matplotlib, and Numpy.
 </p>
 <img width="307" height="281" alt="LinearReLUCrossEntropy1" src="https://github.com/user-attachments/assets/c2277e44-96f5-479d-8b50-c1c144c5865f" />
 <pre>
@@ -49,7 +49,7 @@ options:
 <h4>Class Property Distribution, Uniform, 10 properties, 4 classes</h4>
 <img width="639" height="548" alt="image" src="https://github.com/user-attachments/assets/947663d7-894d-4288-a2b6-1c4d40bf32ac" />
 <pre>
-C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py 1000 1 .001 .5 2 20
+C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py 200 1 .001 .5 2 20
 Using cpu device
 Model: NeuralNetwork(
   (linear_relu_stack): Sequential(
@@ -61,54 +61,39 @@ Model: NeuralNetwork(
   )
 )
 Display the class distributions
-Begin training the model: 2026-11-24 12:21:21.415830
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
+Begin training the model: 2026-12-01 09:50:23.984265
 **************************************************
 **************************************************
 **************************************************
 **************************************************
 
-Done training: 2026-11-24 12:28:03.285687
-Elapsed time: 0:06:41.869857
+Done training: 2026-12-01 09:50:36.908863
+Elapsed time: 0:00:12.924598
 Display the Cross Entropy Loss
 Saved PyTorch Model State to data\linearReLUcrossEntropy.pth
-Begin testing the model: 2026-11-24 12:40:03.804171
+Begin testing the model: 2026-12-01 09:52:44.033225
 
-Done testing.  2026-11-24 12:40:03.885648
-Elapsed time: 0:00:00.081477 Test Results:
+Done testing.  2026-12-01 09:52:44.049647
+Elapsed time: 0:00:00.016422 Test Results:
 |--------|--------|--------|--------|
 |Class   |Count   |Correct |%Correct|
 |--------|--------|--------|--------|
-|1       |234     |234     |100     |
+|1       |57      |57      |100     |
 |--------|--------|--------|--------|
-|2       |269     |269     |100     |
+|2       |59      |59      |100     |
 |--------|--------|--------|--------|
-|3       |254     |254     |100     |
+|3       |40      |40      |100     |
 |--------|--------|--------|--------|
-|4       |243     |243     |100     |
+|4       |44      |44      |100     |
 |--------|--------|--------|--------|
-|Totals  |1000    |1000    |100     |
+|Totals  |200     |200     |100     |
 |--------|--------|--------|--------|
 </pre>
-<h4>Learning Curve, 1000 batches, batch size = 1, learning rate = .001, momentum = 0.5, hidden layers = 2, features = 20</h4>
-<img width="635" height="549" alt="image" src="https://github.com/user-attachments/assets/5ed19f71-5d38-40e8-b41c-28c4bca3213b" />
+<h4>Learning Curve, 200 batches, batch size = 1, learning rate = .001, momentum = 0.5, hidden layers = 2, features = 20</h4>
+<img width="636" height="550" alt="image" src="https://github.com/user-attachments/assets/0a578b9e-2f4a-4962-89d5-06bbf21f2fe7" />
+
 <pre>
-C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py 1000 1 .001 .5 3 15
+C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py 200 1 .001 .5 3 15
 Using cpu device
 Model: NeuralNetwork(
   (linear_relu_stack): Sequential(
@@ -122,50 +107,35 @@ Model: NeuralNetwork(
   )
 )
 Display the class distributions
-Begin training the model: 2026-11-24 12:52:23.767599
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
+Begin training the model: 2026-12-01 10:03:00.508129
 **************************************************
 **************************************************
 **************************************************
 **************************************************
 
-Done training: 2026-11-24 13:05:07.902343
-Elapsed time: 0:12:44.134744
+Done training: 2026-12-01 10:03:16.802779
+Elapsed time: 0:00:16.294650
 Display the Cross Entropy Loss
 Saved PyTorch Model State to data\linearReLUcrossEntropy.pth
-Begin testing the model: 2026-11-24 14:40:23.711126
+Begin testing the model: 2026-12-01 10:18:39.839848
 
-Done testing.  2026-11-24 14:40:23.801500
-Elapsed time: 0:00:00.090374 Test Results:
+Done testing.  2026-12-01 10:18:39.860775
+Elapsed time: 0:00:00.020927 Test Results:
 |--------|--------|--------|--------|
 |Class   |Count   |Correct |%Correct|
 |--------|--------|--------|--------|
-|1       |264     |262     |99      |
+|1       |54      |54      |100     |
 |--------|--------|--------|--------|
-|2       |253     |253     |100     |
+|2       |54      |54      |100     |
 |--------|--------|--------|--------|
-|3       |224     |224     |100     |
+|3       |49      |49      |100     |
 |--------|--------|--------|--------|
-|4       |259     |259     |100     |
+|4       |43      |43      |100     |
 |--------|--------|--------|--------|
-|Totals  |1000    |998     |100     |
-|--------|--------|--------|--------|  
+|Totals  |200     |200     |100     |
+|--------|--------|--------|--------|
 </pre>
 <h4>Learning Curve, 1000 batches, batch size = 1, learning rate = .001, momentum = 0.5, hidden layers = 3, features = 15</h4>
-<img width="635" height="549" alt="image" src="https://github.com/user-attachments/assets/bafbca56-8a1d-4770-8e70-4c098ab55fe9" />
+<img width="632" height="554" alt="image" src="https://github.com/user-attachments/assets/6599fcc8-bd69-4454-b5b6-64af48c4fee6" />
+
 
