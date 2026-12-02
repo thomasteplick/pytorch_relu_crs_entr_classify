@@ -27,7 +27,7 @@ This program uses PyTorch (without a GPU or CUDA), Python 3.13, Matplotlib, and 
 </p>
 <img width="307" height="281" alt="LinearReLUCrossEntropy1" src="https://github.com/user-attachments/assets/c2277e44-96f5-479d-8b50-c1c144c5865f" />
 <br />
-<img width="458" height="128" alt="image" src="https://github.com/user-attachments/assets/16166398-d061-4aa9-829b-d08ee3158c74" />
+<img width="537" height="225" alt="forwardPropagationEquations" src="https://github.com/user-attachments/assets/173d6ed9-e262-4963-9201-357cf13382cf" />
 <pre>
 C:\Users\Thoma\eclipse-workspace\PyTorchClassify\classify>linear_relu_crossentropy.py -h
 usage: linear_relu_crossentry [-h] {100,200,500,1000,2000,5000,10000} {1,2,10,16,32,64} {0.001,0.002,0.01,0.02} {0.5,0.6,0.7,0.8,0.9} {1,2,3} {10,15,20}
